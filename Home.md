@@ -9,14 +9,16 @@ PocketFarm Server Wiki
 # Board
 [게시글 전체 조회(인기순 정렬)](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/게시글-전체-조회)
 
-[게시글 상세 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/게시글-상세-조회)
+❌[게시글 상세 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/게시글-상세-조회)
+
+❌[상품 예약](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/상품-예약)
 
 # My Page
-[마이페이지 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/마이페이지-조회)
+❌[마이페이지 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/마이페이지-조회)
 
 [예약 전체 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/예약-전체-조회)
 
-[예약 상세 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/예약-상세-조회)
+❌[예약 상세 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/예약-상세-조회)
 
 # Home
 [기부 현황 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/기부-현황-조회)
