@@ -4,22 +4,22 @@ PocketFarm Server Wiki
 [http://13.209.112.246:3000/](http://13.209.112.246:3000/)
 
 # User
-[로그인](https://github.com/TEAM-WITH/WITH_Server/wiki/로그인)
+[로그인](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/로그인)
 
 # Board
-[게시글 전체 조회(인기순 정렬)](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글-전체-조회)
+[게시글 전체 조회(인기순 정렬)](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/게시글-전체-조회)
 
-[게시글 상세 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/게시글-상세-조회)
+[게시글 상세 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/게시글-상세-조회)
 
 # My Page
-[마이페이지 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/마이페이지-조회)
+[마이페이지 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/마이페이지-조회)
 
-[예약 전체 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/예약-전체-조회)
+[예약 전체 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/예약-전체-조회)
 
-[예약 상세 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/예약-상세-조회)
+[예약 상세 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/예약-상세-조회)
 
 # Home
-[기부 현황 조회](https://github.com/TEAM-WITH/WITH_Server/wiki/기부-현황-조회)
+[기부 현황 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/기부-현황-조회)
 
 
 
