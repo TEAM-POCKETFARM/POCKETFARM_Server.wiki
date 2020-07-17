@@ -11,7 +11,7 @@ PocketFarm Server Wiki
 
 ❌[게시글 상세 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/게시글-상세-조회)
 
-❌[상품 예약](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/상품-예약)
+[상품 예약](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/상품-예약)
 
 # My Page
 ❌[마이페이지 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/마이페이지-조회)
