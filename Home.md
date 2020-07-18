@@ -7,7 +7,7 @@ PocketFarm Server Wiki
 ✔[로그인](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/로그인)
 
 # Board
-[게시글 전체 조회(인기순 정렬)](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/게시글-전체-조회)
+✔[게시글 전체 조회(인기순 정렬)](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/게시글-전체-조회)
 
 ❌[게시글 상세 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/게시글-상세-조회)
 
