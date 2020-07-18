@@ -4,7 +4,7 @@ PocketFarm Server Wiki
 [http://13.209.112.246:3000/](http://13.209.112.246:3000/)
 
 # User
-[로그인](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/로그인)
+✔[로그인](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/로그인)
 
 # Board
 [게시글 전체 조회(인기순 정렬)](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/게시글-전체-조회)
@@ -13,7 +13,7 @@ PocketFarm Server Wiki
 
 [상품 예약](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/상품-예약)
 
-[상품 찜하기](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/상품-찜하기)
+❌[상품 찜하기](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/상품-찜하기)
 
 # My Page
 [마이페이지 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/마이페이지-조회)
