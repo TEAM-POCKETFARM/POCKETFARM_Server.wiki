@@ -22,7 +22,7 @@ PocketFarm Server Wiki
 [상품 찜하기](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/상품-찜하기)
 
 # My Page
-[마이페이지 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/마이페이지-조회)
+✔[마이페이지 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/마이페이지-조회)
 
 [예약 전체 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/예약-전체-조회)
 
