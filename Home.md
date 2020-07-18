@@ -9,9 +9,9 @@ PocketFarm Server Wiki
 # Board
 ✔[게시글 전체 조회(인기순 정렬)](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/게시글-전체-조회)
 
-❌[게시글 상품 상세 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/상품-상세-조회)
+✔[게시글 상품 상세 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/상품-상세-조회)
 
-❌[게시글 상품 소개 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/상품-소개-조회)
+✔[게시글 상품 소개 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/상품-소개-조회)
 
 ❌[게시글 농장 소개 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/농장-소개-조회)
 
