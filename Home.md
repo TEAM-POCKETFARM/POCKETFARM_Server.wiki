@@ -24,7 +24,7 @@ PocketFarm Server Wiki
 # My Page
 ✔[마이페이지 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/마이페이지-조회)
 
-[예약 전체 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/예약-전체-조회)
+✔[예약 전체 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/예약-전체-조회)
 
 ❌[예약 상세 조회](https://github.com/TEAM-POCKETFARM/POCKETFARM_Server/wiki/예약-상세-조회)
 
